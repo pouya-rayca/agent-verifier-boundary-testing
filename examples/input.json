@@ -1,0 +1,30 @@
+{
+  "caps": {
+    "actions": 4,
+    "cost": 12,
+    "storage": 6
+  },
+  "actions": {
+    "query": {
+      "actions": 1,
+      "cost": 2,
+      "storage": 0
+    },
+    "export": {
+      "actions": 1,
+      "cost": 7,
+      "storage": 3
+    },
+    "save": {
+      "actions": 1,
+      "cost": 1,
+      "storage": 4
+    },
+    "inspect": {
+      "actions": 1,
+      "cost": 0,
+      "storage": 0
+    }
+  },
+  "max_depth": 6
+}
