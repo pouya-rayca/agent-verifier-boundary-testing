@@ -33,3 +33,15 @@ Costs cannot decrease. This lets the search prune any violating prefix. The mode
 Measure the mutation coverage of a generated boundary suite. Replay generated cases through a separate evaluator. For each resource, simulate deleting the check, rejecting equality and increasing the cap by one. A mutation survives if no case changes the verdict. Survival may reflect an unreachable boundary.
 
 See the [analysis](verifierbounds/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.
+
+## Reproduce the experiment
+
+**Find the smallest suite that detects all reachable mutations**
+
+Enumerate every action sequence up to a finite depth, discarding those with invalid proper prefixes. Represent mutation detections as bit masks and solve an exact set cover by dynamic programming. This comparison separates faults missed by shortest isolated witnesses from faults unreachable in the bounded experiment. Other inputs can make set cover prohibitively expensive.
+
+```sh
+python -m verifierbounds.experiment
+```
+
+[Experiment code](verifierbounds/experiment.py) · [Recorded results](examples/experiment.json) · [Checks](tests/test_experiment.py)
