@@ -41,9 +41,9 @@ def audit(data, result):
                 ),
                 None,
             )
-            rows.append(dict(resource=key, mutation=mutation, detected_by=witness))
-    return dict(
-        cases=len(cases),
-        mutation_score=sum(r["detected_by"] is not None for r in rows) / len(rows),
-        mutants=rows,
-    )
+            rows.append({"resource": key, "mutation": mutation, "detected_by": witness})
+    return {
+        "cases": len(cases),
+        "mutation_score": sum(r["detected_by"] is not None for r in rows) / len(rows),
+        "mutants": rows,
+    }
