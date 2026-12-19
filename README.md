@@ -2,7 +2,17 @@
 
 A test meant to exceed the cost cap can hit the action limit first. A rejection then proves very little about the cost check. This generator tracks the full budget vector and retains the shortest sequence that isolates each rule.
 
-Find minimal, isolated counterexamples for resource-constrained agent graders. The package runs as a Python command or as a local experiment service. The included study uses synthetic examples.
+[Replicate the comparison](RESEARCH.md) · [Run locally](#run-the-study) · [Methods](docs/methods.md) · [Verification](docs/verification.md) · [Service guide](docs/operations.md)
+
+## Why does a one-unit change make a cost check easier to test?
+
+A cap of 12 has no valid equality case in the supplied action space. Raising it to 13 produces an equality witness and increases the detected mutations from **seven to nine**. [See the sensitivity analysis →](RESEARCH.md)
+
+## Can a grader stop at the first sign of regression?
+
+With a constant 5% failure probability, testing after every episode gave a 25.28% chance of at least one false alarm within 400 runs. A sequential mixture test gave 2.44%. The [exact calculation](monitoring/results.json) also measures the cost in detection power.
+
+[Sequential monitoring and optional stopping](monitoring/README.md) · [Study implementation](monitoring/)
 
 ```mermaid
 flowchart LR
@@ -13,18 +23,6 @@ flowchart LR
     E["Minimum suite search"]
     A --> B --> C --> D --> E
 ```
-
-## Additional analysis
-
-**[Probability of the first budget violation](docs/advanced-engine.md)**
-
-The [Go engine](engines/main.go) propagates a distribution over reachable states for a finite sequence of independent actions. It measures how often the grader rejects a run, which action triggers rejection and which budgets fail together.
-
-```sh
-go run ./engines < examples/input.json
-```
-
-[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Run the study
 
@@ -46,6 +44,16 @@ The first command after installation reads [this input](examples/input.json) and
 Found a two-case suite that detects all six reachable grader mutations. The isolated boundary generator used three cases.
 
 Read null witnesses together with the search bound. If a sequence reaches multiple failures at once, its verdict can mask a missing rule. The mutation study considers the complete set of violated resources. A grader returning only its first error exposes less information.
+
+## [Probability of the first budget violation](docs/advanced-engine.md)
+
+The [Go engine](engines/main.go) propagates a distribution over reachable states for a finite sequence of independent actions. It measures how often the grader rejects a run, which action triggers rejection and which budgets fail together.
+
+```sh
+go run ./engines < examples/input.json
+```
+
+[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
 
 ## Read the implementation
 
