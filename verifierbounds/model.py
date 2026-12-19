@@ -55,6 +55,8 @@ def analyze(data):
                 raise ValueError("state budget exceeded")
             parent[nxt] = state, action
             queue.append((nxt, depth + 1))
-    return dict(
-        reachable_valid_states=len(parent), isolated_failures=above, at_limit=equal
-    )
+    return {
+        "reachable_valid_states": len(parent),
+        "isolated_failures": above,
+        "at_limit": equal,
+    }

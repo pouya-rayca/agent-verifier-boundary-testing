@@ -35,31 +35,31 @@ def cover(data):
             nxt = prev | mask
             if nxt not in solutions or len(suite) + 1 < len(solutions[nxt]):
                 solutions[nxt] = suite + [list(seq)]
-    return dict(
-        minimum_suite=solutions[full],
-        detectable=full.bit_count(),
-        unreachable=[m for i, m in enumerate(mutations) if not full & (1 << i)],
-    )
+    return {
+        "minimum_suite": solutions[full],
+        "detectable": full.bit_count(),
+        "unreachable": [m for i, m in enumerate(mutations) if not full & (1 << i)],
+    }
 
 
 def experiment():
-    data = dict(
-        caps=dict(actions=3, cost=6),
-        actions=dict(
-            read=dict(actions=1, cost=2),
-            write=dict(actions=1, cost=5),
-            wait=dict(actions=1, cost=0),
-        ),
-        max_depth=4,
-    )
+    data = {
+        "caps": {"actions": 3, "cost": 6},
+        "actions": {
+            "read": {"actions": 1, "cost": 2},
+            "write": {"actions": 1, "cost": 5},
+            "wait": {"actions": 1, "cost": 0},
+        },
+        "max_depth": 4,
+    }
     isolated = audit(data, analyze(data))
-    return dict(
-        oracle=cover(data),
-        isolated_cases=isolated["cases"],
-        isolated_detected=sum(
+    return {
+        "oracle": cover(data),
+        "isolated_cases": isolated["cases"],
+        "isolated_detected": sum(
             r["detected_by"] is not None for r in isolated["mutants"]
         ),
-    )
+    }
 
 
 if __name__ == "__main__":
