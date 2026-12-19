@@ -1,0 +1,30 @@
+{
+  "at_limit": {
+    "actions": [
+      "export",
+      "inspect",
+      "inspect",
+      "inspect"
+    ],
+    "cost": null,
+    "storage": null
+  },
+  "isolated_failures": {
+    "actions": [
+      "export",
+      "inspect",
+      "inspect",
+      "inspect",
+      "inspect"
+    ],
+    "cost": [
+      "export",
+      "export"
+    ],
+    "storage": [
+      "export",
+      "save"
+    ]
+  },
+  "reachable_valid_states": 34
+}
