@@ -1,0 +1,87 @@
+{
+  "horizon": 400,
+  "config": {
+    "cap": 0.05,
+    "alpha": 0.05,
+    "alternatives": [
+      0.065,
+      0.08,
+      0.12,
+      0.2
+    ]
+  },
+  "results": [
+    {
+      "scenario": "boundary",
+      "method": "finalOnly",
+      "alarmProbability": 0.04799235240346863,
+      "expectedTrials": 399.9999999999942
+    },
+    {
+      "scenario": "boundary",
+      "method": "repeated",
+      "alarmProbability": 0.25283739244359055,
+      "expectedTrials": 319.420992439039
+    },
+    {
+      "scenario": "boundary",
+      "method": "mixture",
+      "alarmProbability": 0.024395891068191202,
+      "expectedTrials": 392.791642935856
+    },
+    {
+      "scenario": "adaptiveNull",
+      "method": "finalOnly",
+      "alarmProbability": 0.004973058726787452,
+      "expectedTrials": 399.99999999999136
+    },
+    {
+      "scenario": "adaptiveNull",
+      "method": "repeated",
+      "alarmProbability": 0.1414652121460875,
+      "expectedTrials": 349.8790453246782
+    },
+    {
+      "scenario": "adaptiveNull",
+      "method": "mixture",
+      "alarmProbability": 0.006564813273077791,
+      "expectedTrials": 397.7304612017543
+    },
+    {
+      "scenario": "persistent",
+      "method": "finalOnly",
+      "alarmProbability": 0.9850582835320604,
+      "expectedTrials": 399.999999999997
+    },
+    {
+      "scenario": "persistent",
+      "method": "repeated",
+      "alarmProbability": 0.9937895398608279,
+      "expectedTrials": 70.50698055168279
+    },
+    {
+      "scenario": "persistent",
+      "method": "mixture",
+      "alarmProbability": 0.914598811419154,
+      "expectedTrials": 170.79451511342228
+    },
+    {
+      "scenario": "late",
+      "method": "finalOnly",
+      "alarmProbability": 0.9861140298889643,
+      "expectedTrials": 399.9999999999935
+    },
+    {
+      "scenario": "late",
+      "method": "repeated",
+      "alarmProbability": 0.9884351559539868,
+      "expectedTrials": 227.77414136579642
+    },
+    {
+      "scenario": "late",
+      "method": "mixture",
+      "alarmProbability": 0.8793416272863174,
+      "expectedTrials": 318.5707531418517
+    }
+  ]
+}

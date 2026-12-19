@@ -1,0 +1,10 @@
+{
+  "configuration": {"cap": 0.05, "alpha": 0.05, "alternatives": [0.1, 0.3]},
+  "episodes": [
+    {"id": "run-01", "failed": true},
+    {"id": "run-02", "failed": false},
+    {"id": "run-03", "failed": true},
+    {"id": "run-04", "failed": true},
+    {"id": "run-05", "failed": false}
+  ]
+}
