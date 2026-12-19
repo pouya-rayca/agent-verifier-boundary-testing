@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="336" viewBox="0 0 960 336" role="img" aria-labelledby="title description">
+<title id="title">Checking after every episode changes false-alarm risk</title>
+<desc id="description">At the 5% boundary, checking every episode gives 25.28% probability of an alarm, compared with 4.80% at the end and 2.44% with a mixture.</desc>
+<rect width="960" height="336" rx="16" fill="#fbf7f4"/>
+<text x="34" y="46" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" text-anchor="start">Checking after every episode changes false-alarm risk</text>
+<line x1="225" y1="86" x2="225" y2="245" stroke="#cedbe3" stroke-width="1"/>
+<text x="225" y="268" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">0%</text>
+<line x1="329" y1="86" x2="329" y2="245" stroke="#cedbe3" stroke-width="1"/>
+<text x="329" y="268" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">5%</text>
+<line x1="433" y1="86" x2="433" y2="245" stroke="#cedbe3" stroke-width="1"/>
+<text x="433" y="268" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">10%</text>
+<line x1="537" y1="86" x2="537" y2="245" stroke="#cedbe3" stroke-width="1"/>
+<text x="537" y="268" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">15%</text>
+<line x1="641" y1="86" x2="641" y2="245" stroke="#cedbe3" stroke-width="1"/>
+<text x="641" y="268" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">20%</text>
+<line x1="745" y1="86" x2="745" y2="245" stroke="#cedbe3" stroke-width="1"/>
+<text x="745" y="268" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">25%</text>
+<line x1="849" y1="86" x2="849" y2="245" stroke="#cedbe3" stroke-width="1"/>
+<text x="849" y="268" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="450" text-anchor="middle">30%</text>
+<text x="36" y="112" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="550" text-anchor="start">One final check</text>
+<rect x="225" y="94" width="99.84" height="24" rx="2" fill="#3259af"/>
+<text x="337.84" y="112" fill="#3259af" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">4.80%</text>
+<text x="36" y="168" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="550" text-anchor="start">Repeated checks</text>
+<rect x="225" y="150" width="525.824" height="24" rx="2" fill="#c14920"/>
+<text x="763.824" y="168" fill="#c14920" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">25.28%</text>
+<text x="36" y="224" fill="#172d42" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="550" text-anchor="start">Mixture test</text>
+<rect x="225" y="206" width="50.752" height="24" rx="2" fill="#00786d"/>
+<text x="288.752" y="224" fill="#00786d" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" text-anchor="start">2.44%</text>
+<line x1="329" y1="76" x2="329" y2="246" stroke="#172d42" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="34" y1="282" x2="926" y2="282" stroke="#cedbe3" stroke-width="1"/>
+<text x="34" y="315" fill="#465e70" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="450" text-anchor="start">Exact probability of at least one alarm during 400 episodes with a constant 5% failure rate.</text>
+</svg>
