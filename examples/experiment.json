@@ -1,0 +1,21 @@
+{
+  "isolated_cases": 3,
+  "isolated_detected": 6,
+  "oracle": {
+    "detectable": 6,
+    "minimum_suite": [
+      [
+        "read",
+        "wait",
+        "write"
+      ],
+      [
+        "read",
+        "read",
+        "read",
+        "wait"
+      ]
+    ],
+    "unreachable": []
+  }
+}
