@@ -14,6 +14,18 @@ flowchart LR
     A --> B --> C --> D --> E
 ```
 
+## Additional analysis
+
+**[Probability of the first budget violation](docs/advanced-engine.md)**
+
+The [Go engine](../engines/main.go) propagates a distribution over reachable states for a finite sequence of independent actions. It measures how often the grader rejects a run, which action triggers rejection and which budgets fail together.
+
+```sh
+go run ./engines < examples/input.json
+```
+
+[Go implementation](engines/main.go) · [Test cases](engines/main_test.go) · [Example result](engines/result.json)
+
 ## Implementation map
 
 | Language | Module | Responsibility |

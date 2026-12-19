@@ -1,0 +1,81 @@
+{
+  "baseline": {
+    "timeline": [
+      {
+        "step": 1,
+        "living_states": 4,
+        "survival_probability": 1,
+        "first_hit_probability": 0,
+        "conditional_hazard": 0
+      },
+      {
+        "step": 2,
+        "living_states": 7,
+        "survival_probability": 0.75,
+        "first_hit_probability": 0.25,
+        "conditional_hazard": 0.25
+      },
+      {
+        "step": 3,
+        "living_states": 10,
+        "survival_probability": 0.5,
+        "first_hit_probability": 0.25,
+        "conditional_hazard": 0.3333333333333333
+      },
+      {
+        "step": 4,
+        "living_states": 12,
+        "survival_probability": 0.296875,
+        "first_hit_probability": 0.203125,
+        "conditional_hazard": 0.40625
+      },
+      {
+        "step": 5,
+        "living_states": 0,
+        "survival_probability": 0,
+        "first_hit_probability": 0.296875,
+        "conditional_hazard": 1
+      },
+      {
+        "step": 6,
+        "living_states": 0,
+        "survival_probability": 0,
+        "first_hit_probability": 0,
+        "conditional_hazard": null
+      }
+    ],
+    "violated_sets": {
+      "actions": 0.1630859375,
+      "actions+cost": 0.0439453125,
+      "actions+cost+storage": 0.00390625,
+      "actions+storage": 0.0859375,
+      "cost": 0.1875,
+      "storage": 0.515625
+    },
+    "trigger_action": {
+      "export": 0.421875,
+      "inspect": 0.07421875,
+      "query": 0.0859375,
+      "save": 0.41796875
+    },
+    "expected_steps_including_rejection": 3.546875,
+    "rejection_probability": 1
+  },
+  "cap_relaxation": [
+    {
+      "resource": "actions",
+      "relaxed_rejection": 1,
+      "prevented_probability": 0
+    },
+    {
+      "resource": "cost",
+      "relaxed_rejection": 1,
+      "prevented_probability": 0
+    },
+    {
+      "resource": "storage",
+      "relaxed_rejection": 1,
+      "prevented_probability": 0
+    }
+  ]
+}
