@@ -27,3 +27,9 @@ Supply inclusive integer caps and complete, nonnegative per-action resource vect
 ## Scope
 
 Costs cannot decrease. This lets the search prune any violating prefix. The model excludes refunds, timeouts and tools whose costs depend on previous calls. A hard state budget prevents unbounded memory use. The example uses synthetic data. Its results are a check on the implementation and carry no empirical performance claim.
+
+## Validation study
+
+Measure the mutation coverage of a generated boundary suite. Replay generated cases through a separate evaluator. For each resource, simulate deleting the check, rejecting equality and increasing the cap by one. A mutation survives if no case changes the verdict. Survival may reflect an unreachable boundary.
+
+See the [analysis](verifierbounds/audit.py) and [regression cases](tests/test_audit.py). The command includes these results under `audit`.

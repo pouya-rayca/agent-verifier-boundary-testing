@@ -9,6 +9,86 @@
     "cost": null,
     "storage": null
   },
+  "audit": {
+    "cases": 4,
+    "mutants": [
+      {
+        "detected_by": [
+          "export",
+          "inspect",
+          "inspect",
+          "inspect",
+          "inspect"
+        ],
+        "mutation": "delete",
+        "resource": "actions"
+      },
+      {
+        "detected_by": [
+          "export",
+          "inspect",
+          "inspect",
+          "inspect"
+        ],
+        "mutation": "strict",
+        "resource": "actions"
+      },
+      {
+        "detected_by": [
+          "export",
+          "inspect",
+          "inspect",
+          "inspect",
+          "inspect"
+        ],
+        "mutation": "loose",
+        "resource": "actions"
+      },
+      {
+        "detected_by": [
+          "export",
+          "export"
+        ],
+        "mutation": "delete",
+        "resource": "cost"
+      },
+      {
+        "detected_by": null,
+        "mutation": "strict",
+        "resource": "cost"
+      },
+      {
+        "detected_by": null,
+        "mutation": "loose",
+        "resource": "cost"
+      },
+      {
+        "detected_by": [
+          "export",
+          "save"
+        ],
+        "mutation": "delete",
+        "resource": "storage"
+      },
+      {
+        "detected_by": [
+          "export",
+          "export"
+        ],
+        "mutation": "strict",
+        "resource": "storage"
+      },
+      {
+        "detected_by": [
+          "export",
+          "save"
+        ],
+        "mutation": "loose",
+        "resource": "storage"
+      }
+    ],
+    "mutation_score": 0.7777777777777778
+  },
   "isolated_failures": {
     "actions": [
       "export",
